@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AboutMe</string>
+    <string name="name">Muneeb ur Rehman</string>
+    <string name="Avatar">avatar</string>
+    <string name="yellow_star">Yellow Star</string>
+    <string name="bio">"  Hi, my name is Muneeb ur Rehman,\\n\n        and I am currently learning Kotlin to enhance my skills in Android app development.\\n\\n\n        I spend most of my time exploring variables, functions, classes, and object-oriented concepts,\\n\n        while practicing how to build interactive and responsive mobile applications.\\n\n        Along the way, I am getting familiar with Jetpack components, XML layouts, and coroutines for better performance.\\n\\n\n        My goal is to develop innovative, user-friendly apps that solve real-world problems.\\n\n        Every day, I challenge myself with new coding exercises, debug my projects,\\n\n        and learn from community tutorials and documentation.\\n\n        By staying consistent and practicing regularly,\\n\n        I aim to become a proficient Kotlin developer capable of building robust, scalable, and efficient mobile applications"</string>
+    <string name="What_is_your_nick_name">What is your nick name</string>
+    <string name="Button_text">Done</string>
+</resources>
